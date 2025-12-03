@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Academic Counselor Pro</title>
+    <!-- Tailwind CSS (CDN kept for simplicity in this transition, typically installed locally) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              cairo: ['Cairo', 'sans-serif'],
+            },
+            colors: {
+              primary: {
+                50: '#eef2ff',
+                100: '#e0e7ff',
+                200: '#c7d2fe',
+                300: '#a5b4fc',
+                400: '#818cf8',
+                500: '#6366f1',
+                600: '#4f46e5',
+                700: '#4338ca',
+                800: '#3730a3',
+                900: '#312e81',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Print Styles -->
+    <style>
+      @media print {
+        @page { margin: 1cm; size: A4 portrait; }
+        
+        body { 
+            background: white !important; 
+            font-size: 12pt; 
+            -webkit-print-color-adjust: exact !important; 
+            print-color-adjust: exact !important; 
+        }
+        
+        *, *::before, *::after {
+            animation-duration: 0s !important;
+            animation-delay: 0s !important;
+            transition-duration: 0s !important;
+            opacity: 1 !important;
+        }
+
+        .animate-spin { display: none !important; }
+
+        html, body, #root, main, .h-screen, .overflow-hidden, .overflow-y-auto, .flex-1 {
+          height: auto !important;
+          overflow: visible !important;
+          position: static !important;
+          width: auto !important;
+          flex: none !important;
+          display: block !important;
+        }
+        
+        aside, header, nav, button, .no-print, .fixed { display: none !important; }
+        
+        .recharts-responsive-container {
+           width: 100% !important;
+           height: 300px !important;
+           overflow: visible !important;
+        }
+        .recharts-wrapper {
+           width: 100% !important;
+           display: block !important;
+        }
+
+        .break-inside-avoid {
+            page-break-inside: avoid;
+            margin-bottom: 20px;
+            border: 1px solid #ddd !important;
+            box-shadow: none !important;
+        }
+
+        .grid { display: block !important; }
+        .grid > div { margin-bottom: 1rem; }
+        
+        main { padding: 0 !important; margin: 0 !important; }
+        .bg-gray-50 { background-color: white !important; }
+        .shadow-sm, .shadow-md, .shadow-lg { box-shadow: none !important; }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.555.0",
+    "vite": "https://aistudiocdn.com/vite@^7.2.6",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.1",
+    "firebase/": "https://aistudiocdn.com/firebase@^12.6.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "@vitejs/plugin-react": "https://aistudiocdn.com/@vitejs/plugin-react@^5.1.1",
+    "xlsx": "https://aistudiocdn.com/xlsx@^0.18.5"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-50 text-gray-900 font-sans antialiased">
+    <div id="root"></div>
+    <!-- Entry Point for Vite -->
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
